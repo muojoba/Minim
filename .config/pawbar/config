@@ -1,0 +1,12 @@
+left:
+  - ws
+  - window
+middle:
+  - clock:
+      format: "{time:%a %H:%M}"
+      states:
+        hover: { format: "{time:%a %H:%M:%S}" }
+right:
+  - volume:
+      effects: ripple
+  - battery
